@@ -1,7 +1,10 @@
 body {
     font-family: Arial, sans-serif;
     text-align: center;
+    margin: 0;
+    padding: 20px;
 }
+
 .board {
     display: grid;
     grid-template-columns: repeat(3, 100px);
@@ -9,10 +12,11 @@ body {
     justify-content: center;
     margin: 20px auto;
 }
+
 .cell {
     width: 100px;
     height: 100px;
-    background: #f0f0f0;
+    background-color: #f0f0f0;
     font-size: 48px;
     display: flex;
     justify-content: center;
@@ -20,10 +24,14 @@ body {
     cursor: pointer;
     user-select: none;
 }
+
 .cell:hover {
-    background: #ddd;
+    background-color: #ddd;
 }
+
 button {
     margin-top: 20px;
     padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
 }
